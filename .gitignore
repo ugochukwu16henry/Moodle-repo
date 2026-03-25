@@ -1,0 +1,17 @@
+# Local Moodle configuration
+config.php
+
+# Local data directory (if created inside repo by mistake)
+moodledata/
+public/moodledata/
+
+# Local dependencies
+node_modules/
+vendor/
+
+# Editor / OS files
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
